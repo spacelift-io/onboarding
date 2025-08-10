@@ -6,12 +6,12 @@
 # You can read more about access policies here:
 #
 # https://docs.spacelift.io/concepts/policy/stack-access-policy
-resource "spacelift_policy" "access" {
-  type = "ACCESS"
-
-  name = "All of Engineering gets read access"
-  body = file("${path.module}/policies/access.rego")
-}
+#resource "spacelift_policy" "access" {
+#  type = "ACCESS"
+#
+#  name = "All of Engineering gets read access"
+#  body = file("${path.module}/policies/access.rego")
+#}
 
 # Access policies only take effect when attached to the stack.
 resource "spacelift_policy_attachment" "access" {
